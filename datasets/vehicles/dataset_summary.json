@@ -1,0 +1,41 @@
+{
+  "131232-749706873 (1).mp4": {
+    "images": 36,
+    "boxes": 338,
+    "fp_removed": 0,
+    "dups_removed": 3,
+    "aspect_relabels_applied": 2,
+    "class_counts": {
+      "car": 251,
+      "motorcycle": 60,
+      "bus": 0,
+      "truck": 27
+    }
+  },
+  "traffic.mp4": {
+    "images": 36,
+    "boxes": 116,
+    "fp_removed": 0,
+    "dups_removed": 3,
+    "aspect_relabels_applied": 0,
+    "class_counts": {
+      "car": 89,
+      "motorcycle": 0,
+      "bus": 0,
+      "truck": 27
+    }
+  },
+  "traffic1.mp4": {
+    "images": 60,
+    "boxes": 326,
+    "fp_removed": 0,
+    "dups_removed": 16,
+    "aspect_relabels_applied": 33,
+    "class_counts": {
+      "car": 304,
+      "motorcycle": 7,
+      "bus": 0,
+      "truck": 15
+    }
+  }
+}

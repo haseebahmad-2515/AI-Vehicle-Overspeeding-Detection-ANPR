@@ -1,0 +1,10 @@
+path: C:/Users/User/Desktop/AI_overspeeding/datasets/vehicles
+train: images/train
+val: images/val
+test: images/test
+nc: 4
+names:
+  0: car
+  1: motorcycle
+  2: bus
+  3: truck

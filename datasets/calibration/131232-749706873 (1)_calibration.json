@@ -1,0 +1,68 @@
+{
+  "video_name": "131232-749706873 (1).mp4",
+  "description": "Urban multi-lane arterial carriageway (portrait 1080x1920, 29.92 FPS). Inner 3 dashed-divider lanes (L1->L4) calibrated using DPWH urban standard (3.0m lanes = 9.0m width) and 5 uniform dashed-line cycles (9.0m module = 45.0m). ROI extends across all 5 main carriageway lanes inside the curb.",
+  "fps": 29.917,
+  "frame_width": 1080,
+  "frame_height": 1920,
+  "reference_standard": "Urban arterial DPWH standard (3.0m lanes, 9.0m dash cycle, 1:2 ratio)",
+  "num_lanes": 3,
+  "lane_width_m": 3.0,
+  "total_width_m": 9.0,
+  "zone_length_m": 45.0,
+  "speed_limit_kmh": 40.0,
+  "direction": "approaching",
+  "image_points": [
+    [
+      512.6,
+      1175.0
+    ],
+    [
+      717.1,
+      1175.0
+    ],
+    [
+      834.3,
+      1645.0
+    ],
+    [
+      189.7,
+      1645.0
+    ]
+  ],
+  "world_points_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      9.0,
+      0.0
+    ],
+    [
+      9.0,
+      45.0
+    ],
+    [
+      0.0,
+      45.0
+    ]
+  ],
+  "roi_polygon": [
+    [
+      435,
+      1175
+    ],
+    [
+      785,
+      1175
+    ],
+    [
+      1035,
+      1690
+    ],
+    [
+      20,
+      1690
+    ]
+  ]
+}

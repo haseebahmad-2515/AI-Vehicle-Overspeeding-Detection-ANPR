@@ -1,0 +1,22 @@
+# Core Computer Vision & Deep Learning
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+torch>=2.2.0
+torchvision>=0.17.0
+numpy>=1.26.0
+scipy>=1.12.0
+PyYAML>=6.0
+
+# Tracking & OCR / ANPR
+lap>=0.5.12
+easyocr>=1.7.1
+
+# Dashboard, Analytics & Visualization
+streamlit>=1.38.0
+pandas>=2.2.0
+plotly>=5.22.0
+matplotlib>=3.8.0
+Pillow>=10.0.0
+
+# Browser-Ready H.264 Video Export
+imageio-ffmpeg>=0.5.1

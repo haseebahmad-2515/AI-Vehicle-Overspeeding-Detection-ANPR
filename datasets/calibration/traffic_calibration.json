@@ -1,0 +1,68 @@
+{
+  "video_name": "traffic.mp4",
+  "description": "European 2-lane motorway left carriageway (25 FPS, 3840x2160). Calibrated using German RMS Autobahn standard (3.75m lanes = 7.50m total width) and ~3.6 dashed-line cycles (18.0m module = 65.0m zone length).",
+  "fps": 25.0,
+  "frame_width": 3840,
+  "frame_height": 2160,
+  "reference_standard": "European RMS Autobahn (3.75m lanes, 18.0m dash cycle)",
+  "num_lanes": 2,
+  "lane_width_m": 3.75,
+  "total_width_m": 7.5,
+  "zone_length_m": 65.0,
+  "speed_limit_kmh": 120.0,
+  "direction": "approaching",
+  "image_points": [
+    [
+      1155.0,
+      1052.0
+    ],
+    [
+      1710.0,
+      1052.0
+    ],
+    [
+      1748.0,
+      1935.0
+    ],
+    [
+      325.0,
+      1935.0
+    ]
+  ],
+  "world_points_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      7.5,
+      0.0
+    ],
+    [
+      7.5,
+      65.0
+    ],
+    [
+      0.0,
+      65.0
+    ]
+  ],
+  "roi_polygon": [
+    [
+      1100,
+      940
+    ],
+    [
+      1725,
+      940
+    ],
+    [
+      1765,
+      2060
+    ],
+    [
+      250,
+      2060
+    ]
+  ]
+}

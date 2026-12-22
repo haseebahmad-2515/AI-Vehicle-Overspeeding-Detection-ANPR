@@ -1,0 +1,97 @@
+{
+  "baseline": {
+    "model": "yolo11n.pt",
+    "type": "Baseline Pretrained YOLO11n",
+    "test_images": 21,
+    "ground_truth_boxes": 149,
+    "tp": 89,
+    "fp": 22,
+    "fn": 60,
+    "precision": 0.8018,
+    "recall": 0.5973,
+    "f1_score": 0.6846,
+    "map50": 0.714,
+    "per_class": {
+      "car": {
+        "gt": 110,
+        "tp": 73,
+        "fp": 1,
+        "fn": 37,
+        "precision": 0.9865,
+        "recall": 0.6636
+      },
+      "motorcycle": {
+        "gt": 24,
+        "tp": 4,
+        "fp": 0,
+        "fn": 20,
+        "precision": 1.0,
+        "recall": 0.1667
+      },
+      "bus": {
+        "gt": 0,
+        "tp": 0,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "truck": {
+        "gt": 15,
+        "tp": 12,
+        "fp": 13,
+        "fn": 3,
+        "precision": 0.48,
+        "recall": 0.8
+      }
+    },
+    "sign_false_positives": 14,
+    "duplicate_class_boxes": 7,
+    "avg_latency_ms": 84.3,
+    "inference_fps": 11.9
+  },
+  "custom": {
+    "model": "best.pt",
+    "type": "Custom Fine-Tuned YOLO11n",
+    "test_images": 21,
+    "ground_truth_boxes": 149,
+    "tp": 112,
+    "fp": 16,
+    "fn": 37,
+    "precision": 0.875,
+    "recall": 0.7517,
+    "f1_score": 0.8087,
+    "map50": 0.8357,
+    "per_class": {
+      "car": {
+        "gt": 110,
+        "tp": 89,
+        "fp": 13,
+        "fn": 21,
+        "precision": 0.8725,
+        "recall": 0.8091
+      },
+      "motorcycle": {
+        "gt": 24,
+        "tp": 15,
+        "fp": 1,
+        "fn": 9,
+        "precision": 0.9375,
+        "recall": 0.625
+      },
+      "truck": {
+        "gt": 15,
+        "tp": 8,
+        "fp": 2,
+        "fn": 7,
+        "precision": 0.8,
+        "recall": 0.5333
+      }
+    },
+    "sign_false_positives": 0,
+    "duplicate_class_boxes": 1,
+    "avg_latency_ms": 52.4,
+    "inference_fps": 19.1
+  },
+  "notes": "Evaluated on held-out temporal test blocks from traffic1.mp4 and traffic.mp4. Labels were produced via teacher-assisted semi-automated annotation (yolo11s.pt) with class-agnostic NMS and verified VMS traffic-sign hard-negative suppression."
+}

@@ -1,0 +1,54 @@
+# Python environment & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+tempCodeRunnerFile.py
+
+# Excluded personal/viva notes
+VIVA_GUIDE.md
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large pretrained/teacher model downloads (auto-downloaded by Ultralytics)
+yolo11n.pt
+yolo11s.pt
+*.pt.bak
+
+# Heavy source & processed videos
+datasets/videos/*.mp4
+datasets/videos/*.avi
+datasets/videos/*.mov
+datasets/videos/*.mkv
+output/processed_video*.mp4
+output/processed_videos/
+
+# Intermediate dataset images/labels & diagnostic calibration frames
+datasets/vehicles/images/
+datasets/vehicles/labels/
+datasets/calibration/*_grid.jpg
+datasets/calibration/*_sample.jpg
+datasets/calibration/*_dashes.jpg
+
+# Runtime database, logs, backups & violation evidence captures
+output/traffic_violations.db
+output/logs/
+output/evidence/
+output/.run_backup/
+
+# Heavy training artifacts (keep key summary plots & CSV via negation)
+output/evaluation/training_run/weights/
+output/evaluation/training_run/train_batch*.jpg
+output/evaluation/training_run/val_batch*.jpg
+output/evaluation/training_run/labels*.jpg
+output/evaluation/training_run/BoxP_curve.svg
+output/evaluation/training_run/BoxR_curve.svg
+output/evaluation/training_run/BoxF1_curve.svg
+output/evaluation/training_run/BoxPR_curve.svg
+output/evaluation/training_run/confusion_matrix.svg
